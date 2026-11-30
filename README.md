@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Yasmine Sehli! 👋
 
-<!--
-**yasminette777/yasminette777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Business Computing Student | Business Intelligence
 
-Here are some ideas to get you started:
+I'm interested in Data Analytics, Business Intelligence, and the use of data to support business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills & Technologies
+- SQL
+- Python
+- Power BI
+- DAX
+- Data Visualization
+
+### 📊 Featured Project
+- **Spotify Data Analysis:** Analyzing music data, artists, songs, and listening statistics using SQL and Power BI.
+
+### 🎯 Career Interests
+I'm aiming to become a Data Analyst or Data Scientist, with a particular interest in the luxury and fashion industries.
+
+### 🌱 Currently Learning
+- Improving my SQL and Python skills
+- Developing my data analysis and visualization skills
+- Exploring Business Intelligence
+
+### 📫 Connect with me
+- LinkedIn: www.linkedin.com/in/yasmine-sehli-22a604452
